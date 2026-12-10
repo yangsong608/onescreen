@@ -1,0 +1,69 @@
+{
+  "reviewDate": "2026-10-24",
+  "baselineCapturedAt": "2026-10-24T18:21:12.541214+08:00",
+  "url": "http://127.0.0.1:4173/",
+  "scope": "现状审查；浏览器内演示状态操作；未修改DEMO源码；非客户端真机验证",
+  "baselines": [
+    {"path":"docs/01-产品设计文档.md","lines":459,"sha256":"23f0cf728cc66add8bd1d97b39da7cb672ada774047191f1085f785fd9bbd7b7"},
+    {"path":"docs/02-技术架构文档.md","lines":746,"sha256":"d9a85b868a731217e2a4f15fcd947bdd72d8a181c650f8993349917bdede719c"},
+    {"path":"docs/03-可行性分析文档.md","lines":652,"sha256":"9e4b0e94d39ff41c87459b35e5cb4378ce3ae7b1f7e812c2f8892ebcc29b3c46"},
+    {"path":"docs/04-详细设计文档.md","lines":1141,"sha256":"efc3ee95434e1f1e9d26f12ef069522baae15fd2ee158f5e5f75bbc433ec2698"},
+    {"path":"demo/index.html","lines":1943,"sha256":"b42b9ed992254be3af578e1065305013b4abbebfe28dc22cc28ced1a1f49b745"}
+  ],
+  "shareArchive": {"path":".trae-html-share-packages/demo/index.html.zip","member":"demo/index.html","matchesCurrentDemo":true},
+  "layoutMeasurements": {
+    "desktop": {
+      "actualViewport":{"width":1440,"height":1000},
+      "views":[
+        {"view":"devices","scrollWidth":1440,"pageHeight":1449,"castActionTop":755},
+        {"view":"cast","scrollWidth":1440,"pageHeight":1121},
+        {"view":"transfer","scrollWidth":1440,"pageHeight":1001,"clipboardActionTop":315},
+        {"view":"sync","scrollWidth":1440,"pageHeight":1200},
+        {"view":"settings","scrollWidth":1440,"pageHeight":1470}
+      ]
+    },
+    "tablet": {
+      "requestedViewport":{"width":834,"height":1194},
+      "actualViewport":{"width":834,"height":1184},
+      "views":[
+        {"view":"devices","scrollWidth":834,"pageHeight":1976,"castActionTop":1316},
+        {"view":"cast","scrollWidth":834,"pageHeight":1604},
+        {"view":"transfer","scrollWidth":834,"pageHeight":1470,"clipboardActionTop":810},
+        {"view":"sync","scrollWidth":834,"pageHeight":1996},
+        {"view":"settings","scrollWidth":834,"pageHeight":2546}
+      ]
+    },
+    "phone": {
+      "emulatedViewport":{"width":390,"height":844,"deviceScaleFactor":1,"mobile":true,"touch":true},
+      "views":[
+        {"view":"devices","scrollWidth":390,"pageHeight":2997,"castActionTop":1808},
+        {"view":"cast","scrollWidth":390,"pageHeight":1565,"stageHeight":189,"statsHeight":179.296875},
+        {"view":"transfer","scrollWidth":390,"pageHeight":1759,"clipboardActionTop":1068},
+        {"view":"sync","scrollWidth":390,"pageHeight":2209},
+        {"view":"settings","clientWidth":390,"innerWidth":562,"scrollWidth":562,"visualWidth":390,"scale":1,"pageHeight":2672}
+      ],
+      "note":"最初resize请求390时窗口被限制为500；本表已排除该次数据，使用随后emulate得到的390宽结果。"
+    }
+  },
+  "interactionMeasurements": {
+    "pauseResume":{"before":{"percent":"9%","chunks":"4 / 46","datasetOn":"0"},"after":{"percent":"2%","chunks":"1 / 46"},"observation":"新增示例文件，进度达到4块后暂停并继续；通过MutationObserver等待真实文本变化。"},
+    "modalFocus":{"modal":"modal-pair","start":"不一致 · 中止","afterFirstTab":"BODY","afterSecondTab":"背景权限自检按钮","modalStillOpen":true},
+    "castStart":{"selectedDevice":"mac","previousTrust":true,"state":"投屏中 · Control 47820 / Cast 47822","confirmationVisible":false},
+    "revocation":{"deviceWorkbenchState":"未配对","settingsTrustEntries":["Ysmac 的 MacBook Pro","Pixel 8"]},
+    "noEffectActions":[
+      {"selector":"#clip-list .clip-row:first-child button","text":"再次发送","pageChanged":false,"toastAdded":false},
+      {"selector":"#clip-list .clip-row:nth-child(2) button","text":"查看","pageChanged":false,"toastAdded":false},
+      {"selector":"#view-sync .row .btn.ghost","text":"保留双方版本","pageChanged":false,"toastAdded":false},
+      {"selector":"#view-settings .hist:nth-child(2) button","text":"撤销","pageChanged":false,"toastAdded":false},
+      {"selector":"#view-settings .hist:nth-child(3) button","text":"撤销","pageChanged":false,"toastAdded":false},
+      {"selector":"#view-settings .row button:first-child","text":"导出诊断包","pageChanged":false,"toastAdded":false},
+      {"selector":"#view-settings .row button:last-child","text":"查看协议版本","pageChanged":false,"toastAdded":false}
+    ],
+    "switches":{"count":7,"missingAccessibleNames":7,"missingThumbElements":7,"labels":["采集音频","模拟网络拥塞","延迟优先","自动同步","客户端加密仓库","锁定本地端口","外部接入（配对窗口）"]}
+  },
+  "assetMeasurements":{"imgCount":0,"svgCount":1,"canvasCount":1,"canvasPurpose":"不可扫描的二维码布局示意"},
+  "textStyleMeasurement":{"selector":".foot-note","color":"rgb(93, 102, 119)","surfaceBackground":"rgb(17, 20, 26)","fontSize":"11.5px"},
+  "console":{"errorMessages":0,"warningMessages":0,"note":"只代表本轮浏览器查询结果，不代表全部功能通过。"},
+  "visualInspection":{"screens":["1440桌面工作台","834平板工作台","390手机投屏","390手机设置"],"savedScreenshots":false,"limitation":"Chrome工具拒绝将截图写入工作区；采用工具直接返回的截图眼审，本目录没有截图文件。"},
+  "notVerified":["五种操作系统真机","原生投屏、编码、解码与音频","真实TLS配对及通道授权","真实文件续传与崩溃恢复","Git远端操作","隧道兼容","所有模态及边界流程","批准设计基线的前后截图比对","完整性能和无障碍审计"]
+}
